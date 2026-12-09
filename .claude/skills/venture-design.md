@@ -305,20 +305,19 @@ Save to `03-Business_Architecture/AOM/AOM.md`.
 
 ## STAGE 15: ARM — At-Scale Resourcing Model (F1 Scope)
 
-**Reference:** `06-Resources/Methodology/arm-guide.md`
+**Reference:** tmth-studio/skills, `standards/arm-guide.md` (https://github.com/tmth-studio/skills/blob/main/standards/arm-guide.md). That guide is the only home of the method. Read it before this stage. Do not restate it here.
 
-Structure before numbers. Who does what with what resources for each AOM product component.
+The ARM follows FIT's eight steps. In brief:
+1. One section per core business output (each working, communications, payment and partner product in the AOM).
+2. The direct-labour role that delivers that output.
+3. That role's activities, in the order they happen. Each names its driver: the counted thing it happens once per.
+4. Three cost drivers per activity: labour, items used up and lasting assets. Where one is zero, say why.
+5. The supervisor's support activities, costed the same way.
+6. The span at each level: how many people one supervisor covers.
+7. Repeat each layer up to one chief executive.
+8. Repeat for every output. A role in more than one section is shown in each; its headcount is the sum.
 
-For each LMU component:
-1. Direct personnel responsible
-2. Key activities they perform
-3. Support HR (admin, coordination)
-4. Managerial HR — what drives the ratio?
-5. Resources: HR cost (role, time, rate), depreciable assets, consumables
-
-Repeat for Territory and Head Office.
-
-**Gate:** Complete ARM structure for LMU, Territory, and Head Office — ready for costs to be applied.
+**Done when:** every output has its section, every position sits in a section, and the layers reach one chief executive. This is a checklist, not a finance gate.
 
 Save to `03-Business_Architecture/ARM/ARM.md`.
 
